@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tak - 自己紹介</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    header {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.85;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .card h2 {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #2c3e50;
+    }
+
+    .hobby-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hobby-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.05rem;
+    }
+
+    .hobby-icon {
+      font-size: 1.8rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #888;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>tak</h1>
+    <p>ようこそ、自己紹介ページへ！</p>
+  </header>
+
+  <div class="container">
+    <section class="card">
+      <h2>プロフィール</h2>
+      <p>はじめまして、takです。このページでは私の趣味を紹介します。</p>
+    </section>
+
+    <section class="card">
+      <h2>趣味</h2>
+      <ul class="hobby-list">
+        <li>
+          <span class="hobby-icon">&#9834;</span>
+          <div>
+            <strong>音楽鑑賞</strong><br>
+            ジャンルを問わずいろいろな音楽を聴くのが好きです。
+          </div>
+        </li>
+        <li>
+          <span class="hobby-icon">&#9751;</span>
+          <div>
+            <strong>カフェ巡り</strong><br>
+            休日はお気に入りのカフェでゆっくり過ごしています。
+          </div>
+        </li>
+        <li>
+          <span class="hobby-icon">&#128187;</span>
+          <div>
+            <strong>プログラミング</strong><br>
+            新しい技術を学びながら、ものづくりを楽しんでいます。
+          </div>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2026 tak
+  </footer>
+</body>
+</html>
